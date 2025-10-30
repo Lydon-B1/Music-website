@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Music Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+  <h1 class="brand">Lydon Cameron — Music Portfolio</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="about">
+      <div class="headshot">
+        <img src="Headshot/Headshot.jpg" alt="Headshot">
+      </div>
+      <div class="bio">
+  <h2>Lydon Cameron</h2>
+  <p>Musician • Producer • Composer
+  <br>Lydon Cameron is a music student at Virginia Commonwealth University (VCU) specializing in percussion, electronic production, and vocal recording. He blends traditional musicianship with modern sound design to create innovative, expressive, and professional works that bridge the gap between acoustic and digital music.</p>
+  <p class="meta">Richmond, Va • Available for commissions • Booking email: <a href="mailto:lydon.production@gmail.com">lydon.production@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="music" class="music">
+      <h2>Selected Tracks</h2>
+      <div class="player">
+        <audio id="audioPlayer" controls preload="metadata">
+          Your browser does not support the audio element.
+        </audio>
+        <ul id="playlist" class="playlist">
+          <li data-src="website music/FrutigerAero.mp3">Frutiger Aero</li>
+          <li data-src="website music/Nightshot.mp3">Nightshot</li>
+          <li data-src="website music/Pool.mp3">Pool</li>
+        </ul>
+        <div class="player-controls">
+          <button id="prev">Prev</button>
+          <button id="next">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="video-section">
+      <h2>Video</h2>
+      <video id="showreel" controls playsinline>
+        <source src="Video/Copy of Copy of NATURE PROJECT 3.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+  <p>For bookings and enquiries, email <a href="mailto:lydon.production@gmail.com">lydon.production@gmail.com</a></p>
+  <p>Links: <a href="https://www.instagram.com/prodlydon/" target="_blank" rel="noopener noreferrer">Instagram</a> • <a href="https://tr.ee/zx6JXS9H68" target="_blank" rel="noopener noreferrer">SoundCloud</a> • <a href="https://tr.ee/totI-0HwRF" target="_blank" rel="noopener noreferrer">Spotify</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">© <span id="year"></span> Lydon Cameron — All rights reserved.</div>
+  </footer>
+
+  <script src="audio-manifest.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* Music portfolio styles */
+:root{
+	--bg:#f6f8fa;
+	--card:#ffffff;
+	--accent:#0366d6;
+	--muted:#6b7280;
+	--text:#0f172a;
+}
+*{box-sizing:border-box}
+.html,body{height:100%;}
+html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif;color:var(--text)}
+
+/* Immersive background: gradient base with soft radial color accents and a faint pattern overlay. */
+body{
+	background: linear-gradient(120deg, #071029 0%, #0b3a66 40%, #5b21b6 100%);
+	background-attachment: fixed;
+	position: relative;
+	min-height: 100%;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+
+body::before{
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+	background:
+		radial-gradient(600px 400px at 10% 15%, rgba(124,58,237,0.12), transparent 18%),
+		radial-gradient(500px 300px at 90% 85%, rgba(3,102,214,0.08), transparent 18%),
+		repeating-linear-gradient(135deg, rgba(255,255,255,0.02) 0 2px, transparent 2px 40px);
+	mix-blend-mode: overlay;
+}
+
+/* Ensure content stacks above the decorative background */
+.container, main.container, .site-header .container, .site-footer .container{
+	position: relative;
+	z-index: 1;
+}
+
+/* Slightly lift cards to keep contrast against colorful background */
+.music, .contact, main.container{
+	background: rgba(255,255,255,0.94);
+}
+.container{max-width:1100px;margin:0 auto;padding:1.5rem}
+.site-header{background:transparent;padding:1rem 0}
+.brand{margin:0;display:inline-block;font-size:1.25rem}
+.nav{float:right}
+/* Top header text: make brand and nav links light (near-white) to stand out on the colorful background */
+.site-header .brand,
+.site-header .nav a{
+	color: rgba(250,250,250,0.95);
+}
+.site-header .nav a{color: rgba(255,255,255,0.85);text-decoration:none;margin-left:1rem;font-size:0.95rem}
+.site-header .nav a:hover{color:#ffffff;text-decoration:underline}
+
+main.container{padding-bottom:3rem}
+.about{display:flex;gap:1.5rem;align-items:center;margin-bottom:1.25rem}
+.headshot img{width:180px;height:180px;object-fit:cover;border-radius:8px;display:block;box-shadow:0 8px 20px rgba(15,23,42,0.08)}
+.bio{flex:1}
+.bio h2{margin:0 0 0.5rem 0}
+.meta{color:var(--muted);font-size:0.95rem}
+
+.music{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 8px 30px rgba(15,23,42,0.04);margin-bottom:1rem}
+.player{display:flex;flex-direction:column;gap:0.75rem}
+.playlist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.35rem}
+.playlist li{padding:0.6rem 0.8rem;border-radius:6px;cursor:pointer;color:var(--muted);background:transparent}
+.playlist li.active{background:rgba(3,102,214,0.08);color:var(--accent);font-weight:600}
+.player-controls{display:flex;gap:0.5rem;margin-top:0.5rem}
+.player-controls button{background:var(--accent);color:#fff;border:0;padding:0.5rem 0.75rem;border-radius:6px;cursor:pointer}
+
+.video-section video{width:100%;border-radius:8px;display:block}
+
+.contact{margin-top:1rem;padding:1rem;background:var(--card);border-radius:8px}
+
+.site-footer{padding:1rem 0;color:var(--muted);text-align:center}
+
+@media (max-width:800px){
+	.about{flex-direction:column;align-items:flex-start}
+	.headshot img{width:140px;height:140px}
+	.nav{float:none;margin-top:0.5rem}
+}
